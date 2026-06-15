@@ -1,3 +1,7 @@
 [gd_scene format=3 uid="uid://cqjyeo6qwools"]
 
+[ext_resource type="PackedScene" uid="uid://dpm5g6g41my6h" path="res://networking.tscn" id="1_lgb4g"]
+
 [node name="client" type="Node2D" unique_id=1585466421]
+
+[node name="Networking" parent="." unique_id=1260270612 instance=ExtResource("1_lgb4g")]
